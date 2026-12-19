@@ -1,0 +1,13 @@
+Project: Village Complete 1.2.0
+Target: Minecraft Java 1.21.1 / NeoForge 21.1.267 / Java 21
+
+Build automation:
+- Added .github/workflows/build.yml.
+- GitHub Actions installs Temurin Java 21 and Gradle 8.12.
+- The workflow runs `gradle --no-daemon clean build`.
+- On success, uploads build/libs/*.jar as a 14-day Actions artifact.
+
+Local build status: NOT BUILT in the authoring environment (Gradle executable and dependency access unavailable).
+Runtime status: NOT TESTED IN MINECRAFT. A successful CI compile still needs an in-game test.
+
+Important: A source ZIP is not a compiled JAR. Download the JAR only after the GitHub Actions workflow completes successfully.
